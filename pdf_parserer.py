@@ -17,7 +17,7 @@ def extract_slides(pdf_path: str) -> list[dict]:
 
 # Quick test
 if __name__ == "__main__":
-    data = extract_slides(r"C:\Users\dahod\OneDrive\Desktop\College_DSCE\Internship\InternTask\SampleDeck.pdf")
+    data = extract_slides("sample_data/SampleDeck.pdf")
     for slide in data:
         print(f"--- Slide {slide['slide_number']} ---")
         print(slide["text"])
