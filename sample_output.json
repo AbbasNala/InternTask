@@ -1,0 +1,156 @@
+{
+  "extracted_claims": {
+    "revenue": [
+      {
+        "value": 2440000.0,
+        "metric_type": "ARR",
+        "basis": "projection",
+        "period": "Y1",
+        "slide_number": 9,
+        "exact_quote": "Revenue 24.4"
+      },
+      {
+        "value": 9590000.0,
+        "metric_type": "ARR",
+        "basis": "projection",
+        "period": "Y2",
+        "slide_number": 9,
+        "exact_quote": "95.9"
+      },
+      {
+        "value": 29100000.0,
+        "metric_type": "ARR",
+        "basis": "projection",
+        "period": "Y3",
+        "slide_number": 9,
+        "exact_quote": "291"
+      },
+      {
+        "value": 59850000.0,
+        "metric_type": "ARR",
+        "basis": "projection",
+        "period": "Y4",
+        "slide_number": 9,
+        "exact_quote": "598.5"
+      },
+      {
+        "value": 101400000.0,
+        "metric_type": "ARR",
+        "basis": "projection",
+        "period": "Y5",
+        "slide_number": 9,
+        "exact_quote": "1014"
+      }
+    ],
+    "users": [
+      {
+        "value": 5.0,
+        "metric_type": "users",
+        "basis": "projection",
+        "period": "Months 0-6",
+        "slide_number": 8,
+        "exact_quote": "5"
+      },
+      {
+        "value": 40.0,
+        "metric_type": "users",
+        "basis": "projection",
+        "period": "Months 7-12",
+        "slide_number": 8,
+        "exact_quote": "40"
+      },
+      {
+        "value": 150.0,
+        "metric_type": "users",
+        "basis": "projection",
+        "period": "Year 2",
+        "slide_number": 8,
+        "exact_quote": "150"
+      },
+      {
+        "value": 450.0,
+        "metric_type": "users",
+        "basis": "projection",
+        "period": "Year 3",
+        "slide_number": 8,
+        "exact_quote": "450"
+      },
+      {
+        "value": 1500.0,
+        "metric_type": "users",
+        "basis": "projection",
+        "period": "Years 4-5",
+        "slide_number": 8,
+        "exact_quote": "1,500"
+      },
+      {
+        "value": 40.0,
+        "metric_type": "users",
+        "basis": "projection",
+        "period": "Y1",
+        "slide_number": 9,
+        "exact_quote": "40"
+      },
+      {
+        "value": 150.0,
+        "metric_type": "users",
+        "basis": "projection",
+        "period": "Y2",
+        "slide_number": 9,
+        "exact_quote": "150"
+      },
+      {
+        "value": 450.0,
+        "metric_type": "users",
+        "basis": "projection",
+        "period": "Y3",
+        "slide_number": 9,
+        "exact_quote": "450"
+      },
+      {
+        "value": 900.0,
+        "metric_type": "users",
+        "basis": "projection",
+        "period": "Y4",
+        "slide_number": 9,
+        "exact_quote": "900"
+      },
+      {
+        "value": 1500.0,
+        "metric_type": "users",
+        "basis": "projection",
+        "period": "Y5",
+        "slide_number": 9,
+        "exact_quote": "1,500"
+      },
+      {
+        "value": 95.0,
+        "metric_type": "users",
+        "basis": "projection",
+        "period": "18-month",
+        "slide_number": 11,
+        "exact_quote": "about 95 paying sites"
+      }
+    ],
+    "funding_ask": [
+      {
+        "value": 20000000.0,
+        "metric_type": "funding_ask",
+        "basis": "projection",
+        "period": null,
+        "slide_number": 1,
+        "exact_quote": "Seed round: \u20b92 crore"
+      },
+      {
+        "value": 20000000.0,
+        "metric_type": "funding_ask",
+        "basis": "projection",
+        "period": null,
+        "slide_number": 11,
+        "exact_quote": "\u20b92 crore seed for 15% equity"
+      }
+    ]
+  },
+  "conflicts_found": 0,
+  "conflicts": []
+}
