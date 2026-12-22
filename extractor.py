@@ -2,6 +2,8 @@ import os
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
+import time
+from google.genai.errors import ServerError
 
 from pdf_parserer import extract_slides
 from Schema import DeckExtraction
@@ -32,16 +34,24 @@ def extract_deck_metrics(pdf_path: str) -> DeckExtraction:
         f"--- Slide {s['slide_number']} ---\n{s['text']}" for s in slides
     )
 
-    response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=formatted_slides,
-        config=types.GenerateContentConfig(
-            system_instruction=SYSTEM_PROMPT,
-            temperature=0.0,
-            response_mime_type="application/json",
-            response_schema=DeckExtraction,
-        ),
-    )
+    for attempt in range(3):
+        try:
+            response = client.models.generate_content(
+                model="gemini-3.5-flash-lite",
+                contents=formatted_slides,
+                config=types.GenerateContentConfig(
+                    system_instruction=SYSTEM_PROMPT,
+                    temperature=0.0,
+                    response_mime_type="application/json",
+                    response_schema=DeckExtraction,
+                ),
+            )
+            break
+        except ServerError as e:
+            if attempt == 2:
+                raise e
+            time.sleep(2 * (attempt + 1))  # waits 2s, then 4s
+
 
     # Validate the returned JSON back into your Pydantic model
     return DeckExtraction.model_validate_json(response.text)
